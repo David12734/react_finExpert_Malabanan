@@ -1,0 +1,19 @@
+{
+  "services": [
+    { "label": "Tax Planning", "href": "#" },
+    { "label": "Bookkeeping", "href": "#" },
+    { "label": "Audit Support", "href": "#" },
+    { "label": "Payroll", "href": "#" }
+  ],
+  "company": [
+    { "label": "About Us", "href": "#" },
+    { "label": "Careers", "href": "#" },
+    { "label": "Blog", "href": "#" },
+    { "label": "Contact", "href": "#" }
+  ],
+  "legal": [
+    { "label": "Privacy Policy", "href": "#" },
+    { "label": "Terms of Service", "href": "#" },
+    { "label": "Cookie Policy", "href": "#" }
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "value": "15+",
+    "label": "Years Experience",
+    "color": "text-blue-400"
+  },
+  {
+    "id": 2,
+    "value": "$2M+",
+    "label": "Taxes Saved",
+    "color": "text-green-400"
+  },
+  {
+    "id": 3,
+    "value": "500+",
+    "label": "Clients Served",
+    "color": "text-purple-400"
+  },
+  {
+    "id": 4,
+    "value": "100%",
+    "label": "Commitment",
+    "color": "text-orange-400"
+  }
+]
